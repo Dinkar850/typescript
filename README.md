@@ -21,7 +21,7 @@
     - [Object](#object)
   - [Special](#object-data-types)
     - [any](#any)
-    - [unknown](#unkown)
+    - [unknown](#unknown)
   - [Function](#function-types)
     - [Return types](#return-types)
     - [Param types](#params-types)
@@ -354,7 +354,7 @@ const obj4: {
   - dealing with dynamic values from APIs
   - when working with third party libraries that lack type definitions
 
-### Unkown
+### Unknown
 
 - similar to `any` but a bit type safer as forces type checking before performing operations on value
 
