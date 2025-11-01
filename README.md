@@ -21,7 +21,7 @@
     - [Object](#object)
   - [Special](#object-data-types)
     - [any](#any)
-    - [unknown](#unknown)
+    - [unknown](#unkown)
   - [Function](#function-types)
     - [Return types](#return-types)
     - [Param types](#params-types)
